@@ -7,6 +7,7 @@ namespace proba1
         {
             Console.WriteLine("Привет");
             Console.WriteLine("Бесплатно");
+            Console.WriteLine("Мама");
         }
     }
 }
